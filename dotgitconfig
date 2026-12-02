@@ -3,8 +3,8 @@
         excludesfile = ~/.gitignore
 
 [user]
-        name = Leonardo Giordani
-        email = giordani.leonardo@gmail.com
+        name = 
+        email = 
 
 [color]
         branch = auto
@@ -38,9 +38,6 @@
         # CheckOut Branch
         cob = checkout -b
         
-        # CheckOut Develop
-        cod = checkout develop
-
         # CheckOut Ma(ster|in)
         com = "!git checkout $(git master)"
 
@@ -61,13 +58,12 @@
         # Commit using another commit message.
         ciu = "!f() { git ci -m \"$(git log -1 --format=%B $1)\"; }; f"
 
-        dd = "!git diff $(git merge-base develop $(git brn))..$(git brn)"
         ddn = "!git dd --name-only"
-	df = diff --color-words="[^[:space:]]|([[:alnum:]]|UTF_8_GUARD)+"
+        df = diff --color-words="[^[:space:]]|([[:alnum:]]|UTF_8_GUARD)+"
 
         # Diff with extended context
-        dfu = "!git df -U20"
-        diffu = "!git diff -U20"
+        dfu = "!git df -U40"
+        diffu = "!git diff -U40"
 
         # Either `master` or `main`
         master = "!git brv | grep -Eo '^\\*? +(master|main)' | sort | head -n 1 | sed -r s,'\\*? +',,g"
@@ -77,9 +73,6 @@
         # Master Diff Name-only
         # Show the differences between the current branch and the master one.
         mdn = "!git md --name-only"
-
-        # MErge Develop
-        med = merge develop
 
         # MErge Master
         mem = "!git merge $(git master)"
@@ -112,8 +105,8 @@
         ss = "!git s --stat"
 
         # Show with extended context
-        su = "!git s -U20"
-        
+        su = "!git s -U40"
+
         # STatus
         st = status
 
@@ -136,3 +129,6 @@
 
 [fetch]
         prune = true
+
+[diff]
+    	algorithm = histogram

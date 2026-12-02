@@ -40,6 +40,14 @@ export NVM_DIR="$HOME/.nvm"
 
 
 ###############################
+# TeX Live 2025 (upstream, not Ubuntu's)
+export PATH="$HOME/texlive/2026/bin/x86_64-linux:$PATH"
+export MANPATH="$HOME/texlive/2026/texmf-dist/doc/man:$MANPATH"
+export INFOPATH="$HOME/texlive/2026/texmf-dist/doc/info:$INFOPATH"
+
+
+###############################
 # Claude
 
-export PATH="${HOME}/.claude/bin:${PATH}"
+export PATH="$HOME/.claude/bin:$PATH"
+
